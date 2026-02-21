@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" data-th-href="@{'/css/output.css'}"/>
+<!--    <style>-->
+<!--        .container{-->
+<!--            margin:auto;-->
+<!--            width:50%;-->
+<!--            padding:30px;-->
+<!--            background:white;-->
+<!--        }-->
+<!--    </style>-->
+
+</head>
+<body>
+    <div class="container bg-gray-200 w-1/2 p-4 flex flex-col justify-center items-center space-y-3 mx-auto mt-4">
+
+        <h1 class="text-2xl font-bold" data-th-text="${name}">Welcome to home page</h1>
+
+        <p class="text-xl text-gray-700">youtube Channel : <span data-th-text="${youtubeChannel}"></span></p>
+        <p>Github Repo link : <span data-th-text="${GithubRepository}"></span></p>
+
+        <a th:href="${GithubRepository}">Click here to open</a>
+
+        <p class="text-gray-600">Lorem ipsum dolor sit amet, consectetur adipisicing elit. A ab accusantium aspernatur consectetur delectus eligendi et eveniet facere harum ipsum maiores natus nobis nostrum placeat praesentium quaerat repellat tempore, vitae.
+        </p>
+        <button class="px-3 py-3 rounded bg-blue-700 text-white hover:bg-blue-6">Click Here</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="en" xmlns:parent>
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+    <h1>This is about page</h1>
+    <hr/>
+    <!-- using fragment   -->
+<!--    <div class="host-tag" th:insert="~{base :: parent(~{::div})}"></div>-->
+    <div class="host-tag" th:replace="${isLogin} ? ~{base :: parent(~{::section})} : ~{base::test(~{::#not_logged_in})}">
+       <section>
+           <h2>this is dynamic content</h2>
+           <p>Lorem ipsum,dolor sit amet consectetur</p>
+           <button>Click on Dynamic Content</button>
+       </section>
+        <section id="not_logged_in">
+            <h1>User is not logged in</h1>
+
+        </section>
+    </div>
+
+
+</body>
+</html>

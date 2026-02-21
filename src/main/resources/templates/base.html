@@ -1,0 +1,25 @@
+<!-- page layout-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+<!--    <div class="parent-fragment" th:fragment="parent(x,y)">-->
+    <div class="parent-fragment" th:fragment="parent(content)">
+      <h1> This is parent fragment</h1>
+      <p>Hey! I am a parent Html file , children obey me okay otherwise you will face hard time in your life </p>
+<!--      <h1> Value of x is <span th:text="${x}"></span></h1>-->
+<!--      <h1> Value of y is <span th:text="${y}"></span></h1>-->
+      <div th:replace="${content}"></div>
+    </div>
+
+    <div  th:fragment="test(content)">
+       <h1> This is test fragment</h1>
+        <div th:replace="${content}"></div>
+    </div>
+
+</body>
+</html>
+
